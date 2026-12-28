@@ -23,8 +23,8 @@ the top level is just a plain directory holding several independently
 repo-managed clones, not a git repo itself, so `git submodule` run from
 there fails with "fatal: not a git repository."
 
-kaos-configs, droid-config-perseus, android-headers, libhybris, and
-libgbinder are private repos. Authenticate before `repo sync`:
+kaos-configs, droid-config-perseus, android-headers, libhybris, libgbinder,
+and mesa-kgsl are private repos. Authenticate before `repo sync`:
 ```bash
 gh auth login
 gh auth setup-git

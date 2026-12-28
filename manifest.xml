@@ -48,4 +48,5 @@ See README.md in this same repo for setup and usage instructions.
        commits); genuinely struct-incompatible with stock wlroots 0.17.1,
        see build-phoc-chroot.sh for why this matters. -->
   <project name="wlroots" path="hybris/mw/wlroots-hwcomposer" revision="noble" />
+  <project name="mesa-kgsl" path="hybris/mw/mesa-kgsl" revision="master" />
 </manifest>
