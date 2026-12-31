@@ -23,8 +23,8 @@ the top level is just a plain directory holding several independently
 repo-managed clones, not a git repo itself, so `git submodule` run from
 there fails with "fatal: not a git repository."
 
-kaos-configs, droid-config-perseus, android-headers, libhybris, libgbinder,
-and mesa-kgsl are private repos. Authenticate before `repo sync`:
+kaos-configs, android-headers and mesa-kgsl are private repos. Authenticate
+before `repo sync`:
 ```bash
 gh auth login
 gh auth setup-git
@@ -36,7 +36,9 @@ gh auth setup-git
 hybris/kaos-configs/build-rootfs.sh --distro kali   # or ubuntu, debian
 ```
 
-Requires Docker. On macOS, `build-rootfs.sh` verifies arm64 execution works
+Requires Docker. An arm64 machine builds natively, without an emulator.
+SailfishOS (`--distro sailfish`) is not covered here: its SDK needs an x86_64
+Linux PC. On macOS, `build-rootfs.sh` verifies arm64 execution works
 under Docker Desktop's own VM automatically. On x86_64 Linux hosts it
 registers the `qemu-aarch64` binfmt handler itself (best-effort) or tells
 you the exact package/command to install it manually.
